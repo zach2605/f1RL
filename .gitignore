@@ -1,0 +1,14 @@
+rl-env/
+__pycache__/
+*.pyc
+videos/
+ppo_car_lidar_300k.zip
+ppo_car_lidar_600k_entcoef.zip
+ppo_car_lidar_v1.zip
+ppo_car_lidar_v2_600k.zip
+ppo_car_lidar_v3_framestack.zip
+ppo_car_lidar_v3_framestack_v2.zip
+car_crop_debug.png
+lidar_debug.png
+car_front_centre.py
+diagnostic.py
